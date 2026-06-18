@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hỗ trợ VNeID - Công an xã Đăk Tô</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="badge">CÔNG AN XÃ ĐĂK TÔ</div>
+  <h1>HỖ TRỢ NGƯỜI DÂN TRÊN VNEID</h1>
+  <p>Hướng dẫn từng bước, có hình minh họa ngay bên dưới mỗi bước. Bản này đã chuẩn hóa tên ảnh để đăng GitHub Pages không bị mất hình.</p>
+  <div class="actions">
+    <a class="btn primary" href="#noi-dung">Xem hướng dẫn</a>
+    <button class="btn outline" onclick="window.print()">In trang</button>
+  </div>
+</header>
+
+<main>
+  <section class="prepare">
+    <b>Chuẩn bị:</b>
+    <span>CCCD gắn chip</span>
+    <span>Điện thoại có SIM đăng ký VNeID</span>
+    <span>Thẻ BHYT nếu tích hợp BHYT</span>
+    <span>Số tài khoản ngân hàng/mobile money nếu làm an sinh xã hội</span>
+  </section>
+
+  <section class="quick" id="noi-dung">
+    
+      <article class="quick-card" onclick="showGuide('kich-hoat')">
+        <div class="icon">01</div>
+        <h2>Kích hoạt tài khoản VNeID</h2>
+        <p>Hướng dẫn kích hoạt tài khoản định danh điện tử, tạo mật khẩu, passcode và đăng nhập lại.</p>
+      </article>
+    
+
+      <article class="quick-card" onclick="showGuide('bhyt')">
+        <div class="icon">02</div>
+        <h2>Tích hợp thẻ BHYT vào VNeID</h2>
+        <p>Đã cập nhật đầy đủ hình minh họa cho từng bước tích hợp thẻ bảo hiểm y tế.</p>
+      </article>
+    
+
+      <article class="quick-card" onclick="showGuide('asxh')">
+        <div class="icon">03</div>
+        <h2>Tích hợp tài khoản hưởng an sinh xã hội</h2>
+        <p>Hướng dẫn tích hợp tài khoản ngân hàng hoặc mobile money để hưởng an sinh xã hội.</p>
+      </article>
+    
+
+      <article class="quick-card" onclick="showGuide('doi-thiet-bi')">
+        <div class="icon">04</div>
+        <h2>Đổi thiết bị trên VNeID</h2>
+        <p>Hướng dẫn đăng nhập VNeID trên điện thoại mới bằng xác thực NFC và OTP.</p>
+      </article>
+    
+  </section>
+
+  <section class="tools">
+    <input id="searchBox" type="search" placeholder="Tìm nhanh: OTP, passcode, BHYT, NFC..." oninput="filterContent()">
+    <button class="btn small" onclick="showAll()">Hiện tất cả</button>
+    <button class="btn small light" onclick="showGuide('kich-hoat')">Thu gọn về mục 1</button>
+  </section>
+
+  
+    <section class="guide active" id="kich-hoat">
+      <div class="guide-head">
+        <div>
+          <p class="label">Mục 01</p>
+          <h2>Kích hoạt tài khoản VNeID</h2>
+          <p>Hướng dẫn kích hoạt tài khoản định danh điện tử, tạo mật khẩu, passcode và đăng nhập lại.</p>
+        </div>
+        <a href="#noi-dung">↑ Lên trên</a>
+      </div>
+      <div class="steps">
+        
+      <article class="step-card">
+        <div class="step-title">
+          <span>1</span>
+          <h3>Bước 1: Truy cập VNeID</h3>
+        </div>
+        <p>Mở ứng dụng VNeID hoặc truy cập website VNeID, chọn “Kích hoạt tài khoản định danh điện tử”.</p>
+        <div class='step-images'><img src='assets/kichhoat-1.jpg' alt='Bước 1: Truy cập VNeID - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>2</span>
+          <h3>Bước 2: Điền thông tin</h3>
+        </div>
+        <p>Nhập số định danh cá nhân/số căn cước và số điện thoại đã đăng ký.</p>
+        <div class='step-images'><img src='assets/kichhoat-2.jpg' alt='Bước 2: Điền thông tin - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>3</span>
+          <h3>Bước 3: Nhập mã OTP</h3>
+        </div>
+        <p>Nhập mã OTP được gửi về điện thoại. Cần nhập trong thời gian mã còn hiệu lực.</p>
+        <div class='step-images'><img src='assets/kichhoat-3.jpg' alt='Bước 3: Nhập mã OTP - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>4</span>
+          <h3>Bước 4: Thiết lập mật khẩu</h3>
+        </div>
+        <p>Tạo mật khẩu từ 8 đến 20 ký tự, gồm số, chữ hoa, chữ thường và ký tự đặc biệt.</p>
+        <div class='step-images'><img src='assets/kichhoat-4.jpg' alt='Bước 4: Thiết lập mật khẩu - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>5</span>
+          <h3>Bước 5: Tạo passcode</h3>
+        </div>
+        <p>Tạo mã passcode gồm 6 chữ số để xác thực khi dùng các dịch vụ trên VNeID.</p>
+        <div class='step-images'><img src='assets/kichhoat-5.jpg' alt='Bước 5: Tạo passcode - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>6</span>
+          <h3>Bước 6: Thiết lập câu hỏi bảo mật</h3>
+        </div>
+        <p>Chọn câu hỏi bảo mật và nhập câu trả lời để sử dụng khi cần xác minh danh tính.</p>
+        <div class='step-images'><img src='assets/kichhoat-6.jpg' alt='Bước 6: Thiết lập câu hỏi bảo mật - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>7</span>
+          <h3>Bước 7: Kích hoạt thành công</h3>
+        </div>
+        <p>Sau khi thiết lập xong câu hỏi bảo mật, hệ thống thông báo kích hoạt tài khoản thành công.</p>
+        <div class='step-images'><img src='assets/kichhoat-7.jpg' alt='Bước 7: Kích hoạt thành công - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>8</span>
+          <h3>Bước 8: Đăng nhập lại để sử dụng</h3>
+        </div>
+        <p>Đăng nhập lại bằng số căn cước và mật khẩu đã tạo.</p>
+        <div class='step-images'><img src='assets/kichhoat-8.jpg' alt='Bước 8: Đăng nhập lại để sử dụng - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>9</span>
+          <h3>Bước 9-10: Nhập OTP và hoàn thành</h3>
+        </div>
+        <p>Nhập mã OTP được gửi về số điện thoại để vào ứng dụng và hoàn tất quá trình kích hoạt.</p>
+        <div class='step-images'><img src='assets/kichhoat-9.jpg' alt='Bước 9-10: Nhập OTP và hoàn thành - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      </div>
+    </section>
+        
+
+    <section class="guide " id="bhyt">
+      <div class="guide-head">
+        <div>
+          <p class="label">Mục 02</p>
+          <h2>Tích hợp thẻ BHYT vào VNeID</h2>
+          <p>Đã cập nhật đầy đủ hình minh họa cho từng bước tích hợp thẻ bảo hiểm y tế.</p>
+        </div>
+        <a href="#noi-dung">↑ Lên trên</a>
+      </div>
+      <div class="steps">
+        
+      <article class="step-card">
+        <div class="step-title">
+          <span>1</span>
+          <h3>Bước 1: Đăng nhập vào VNeID</h3>
+        </div>
+        <p>Mở ứng dụng VNeID và đăng nhập tài khoản. Lưu ý: cần cập nhật ứng dụng VNeID phiên bản 2.0.4 trở lên.</p>
+        <div class='step-images'><img src='assets/bhyt-1.jpg' alt='Bước 1: Đăng nhập vào VNeID - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>2</span>
+          <h3>Bước 2: Chọn Ví giấy tờ và Tích hợp thông tin</h3>
+        </div>
+        <p>Tại màn hình chính, chọn “Ví giấy tờ”, sau đó chọn “Tích hợp thông tin”.</p>
+        <div class='step-images'><img src='assets/bhyt-2.jpg' alt='Bước 2: Chọn Ví giấy tờ và Tích hợp thông tin - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>3</span>
+          <h3>Bước 3: Tạo mới yêu cầu</h3>
+        </div>
+        <p>Trong mục tích hợp thông tin, chọn nút “Tạo mới yêu cầu”.</p>
+        <div class='step-images'><img src='assets/bhyt-3.jpg' alt='Bước 3: Tạo mới yêu cầu - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>4</span>
+          <h3>Bước 4: Chọn loại thông tin là Thẻ BHYT</h3>
+        </div>
+        <p>Nhấn vào mục chọn loại thông tin, sau đó chọn “Thẻ bảo hiểm y tế”.</p>
+        <div class='step-images'><img src='assets/bhyt-4.jpg' alt='Bước 4: Chọn loại thông tin là Thẻ BHYT - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>5</span>
+          <h3>Bước 5: Nhập số thẻ BHYT và gửi yêu cầu</h3>
+        </div>
+        <p>Nhập thông tin theo yêu cầu, chọn đơn vị cấp thẻ BHYT, nhập số thẻ BHYT, tích xác nhận thông tin đúng và bấm “Gửi yêu cầu”.</p>
+        <div class='step-images'><img src='assets/bhyt-5.jpg' alt='Bước 5: Nhập số thẻ BHYT và gửi yêu cầu - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      </div>
+    </section>
+        
+
+    <section class="guide " id="asxh">
+      <div class="guide-head">
+        <div>
+          <p class="label">Mục 03</p>
+          <h2>Tích hợp tài khoản hưởng an sinh xã hội</h2>
+          <p>Hướng dẫn tích hợp tài khoản ngân hàng hoặc mobile money để hưởng an sinh xã hội.</p>
+        </div>
+        <a href="#noi-dung">↑ Lên trên</a>
+      </div>
+      <div class="steps">
+        
+      <article class="step-card">
+        <div class="step-title">
+          <span>1</span>
+          <h3>Bước 1: Chọn An sinh xã hội</h3>
+        </div>
+        <p>Đăng nhập VNeID, tại nhóm dịch vụ chọn mục “An sinh xã hội”.</p>
+        <div class='step-images'><img src='assets/asxh-1.jpg' alt='Bước 1: Chọn An sinh xã hội - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>2</span>
+          <h3>Bước 2: Chọn tài khoản hưởng an sinh xã hội</h3>
+        </div>
+        <p>Chọn “Tài khoản hưởng an sinh xã hội”, nhập số tài khoản ngân hàng hoặc tài khoản mobile money.</p>
+        <div class='step-images'><img src='assets/asxh-2.jpg' alt='Bước 2: Chọn tài khoản hưởng an sinh xã hội - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>3</span>
+          <h3>Bước 3: Nhập passcode</h3>
+        </div>
+        <p>Nhập mã passcode VNeID gồm 6 số để xác thực.</p>
+        <div class='step-images'><img src='assets/asxh-3.jpg' alt='Bước 3: Nhập passcode - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>4</span>
+          <h3>Bước 4: Xác nhận thông tin</h3>
+        </div>
+        <p>Nhập đầy đủ thông tin cá nhân, tích chọn nội dung xác nhận đã đọc mục đích chia sẻ và nhấn “Tiếp tục”.</p>
+        <div class='step-images'><img src='assets/asxh-4.jpg' alt='Bước 4: Xác nhận thông tin - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>5</span>
+          <h3>Bước 5: Gửi thông tin</h3>
+        </div>
+        <p>Bấm “Gửi thông tin”. Màn hình sẽ xác nhận yêu cầu đăng ký an sinh xã hội thành công.</p>
+        <div class='step-images'><img src='assets/asxh-5.jpg' alt='Bước 5: Gửi thông tin - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      </div>
+    </section>
+        
+
+    <section class="guide " id="doi-thiet-bi">
+      <div class="guide-head">
+        <div>
+          <p class="label">Mục 04</p>
+          <h2>Đổi thiết bị trên VNeID</h2>
+          <p>Hướng dẫn đăng nhập VNeID trên điện thoại mới bằng xác thực NFC và OTP.</p>
+        </div>
+        <a href="#noi-dung">↑ Lên trên</a>
+      </div>
+      <div class="steps">
+        
+      <article class="step-card">
+        <div class="step-title">
+          <span>1</span>
+          <h3>Bước 1: Tải ứng dụng VNeID</h3>
+        </div>
+        <p>Cài đặt ứng dụng VNeID trên thiết bị mới.</p>
+        <div class='step-images'><img src='assets/doithietbi-1.jpg' alt='Bước 1: Tải ứng dụng VNeID - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>2</span>
+          <h3>Bước 2: Mở ứng dụng trên thiết bị mới</h3>
+        </div>
+        <p>Mở ứng dụng VNeID để bắt đầu đăng nhập.</p>
+        <div class='step-images'><img src='assets/doithietbi-2.jpg' alt='Bước 2: Mở ứng dụng trên thiết bị mới - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>3</span>
+          <h3>Bước 3: Nhập thông tin đăng nhập</h3>
+        </div>
+        <p>Nhập số căn cước và mật khẩu đã được cấp/tạo trước đó.</p>
+        <div class='step-images'><img src='assets/doithietbi-3.jpg' alt='Bước 3: Nhập thông tin đăng nhập - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>4</span>
+          <h3>Bước 4: Xác nhận đăng nhập</h3>
+        </div>
+        <p>Thiết bị mới hiển thị thông báo xác nhận đăng nhập, bấm “Xác nhận”.</p>
+        <div class='step-images'><img src='assets/doithietbi-4.jpg' alt='Bước 4: Xác nhận đăng nhập - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>5</span>
+          <h3>Bước 5: Xác nhận NFC</h3>
+        </div>
+        <p>Chọn dòng chữ xác thực NFC bằng thẻ căn cước gắn chip.</p>
+        <div class='step-images'><img src='assets/doithietbi-5.jpg' alt='Bước 5: Xác nhận NFC - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>6</span>
+          <h3>Bước 6: Đọc hướng dẫn và nhấn Tiếp tục</h3>
+        </div>
+        <p>Đọc hướng dẫn sử dụng tính năng NFC trên màn hình, sau đó nhấn “Tiếp tục”.</p>
+        <div class='step-images'><img src='assets/doithietbi-6.jpg' alt='Bước 6: Đọc hướng dẫn và nhấn Tiếp tục - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>7</span>
+          <h3>Bước 7: Đưa căn cước gần thiết bị</h3>
+        </div>
+        <p>Đưa căn cước gắn chip lại gần điện thoại để thiết bị nhận diện.</p>
+        <div class='step-images'><img src='assets/doithietbi-7.jpg' alt='Bước 7: Đưa căn cước gần thiết bị - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      <article class="step-card">
+        <div class="step-title">
+          <span>8</span>
+          <h3>Bước 8: Nhập mã OTP</h3>
+        </div>
+        <p>Nhập mã OTP được gửi về số điện thoại để hoàn tất đăng nhập trên thiết bị mới.</p>
+        <div class='step-images'><img src='assets/doithietbi-8.jpg' alt='Bước 8: Nhập mã OTP - hình minh họa' onclick='openLightbox(this.src, this.alt)'></div>
+      </article>
+    
+      </div>
+    </section>
+        
+
+  <section class="contact">
+    <h2>Cần hỗ trợ trực tiếp?</h2>
+    <p>Người dân liên hệ Công an xã Đăk Tô hoặc Tổ công nghệ số cộng đồng tại thôn để được hướng dẫn.</p>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-inner" onclick="event.stopPropagation()">
+    <button onclick="closeLightbox()">×</button>
+    <img id="lightboxImg" src="" alt="">
+    <p id="lightboxText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

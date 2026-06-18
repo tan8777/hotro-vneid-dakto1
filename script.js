@@ -1,0 +1,8 @@
+const ids = ['kich-hoat','bhyt','asxh','doi-thiet-bi'];
+function markCard(id){document.querySelectorAll('.quick-card').forEach(c=>c.classList.remove('active'));const i=ids.indexOf(id);if(i>=0)document.querySelectorAll('.quick-card')[i].classList.add('active')}
+function showGuide(id){document.body.classList.remove('show-all');document.querySelectorAll('.guide').forEach(g=>g.classList.remove('active'));const el=document.getElementById(id);if(el){el.classList.add('active');markCard(id);el.scrollIntoView({behavior:'smooth',block:'start'})}}
+function showAll(){document.body.classList.add('show-all');document.querySelectorAll('.quick-card').forEach(c=>c.classList.remove('active'))}
+function filterContent(){const q=document.getElementById('searchBox').value.trim().toLowerCase();if(q)document.body.classList.add('show-all');document.querySelectorAll('.step-card').forEach(card=>{const match=card.innerText.toLowerCase().includes(q)||q==='';card.classList.toggle('hidden-search',q!==''&&!match)});document.querySelectorAll('.guide').forEach(guide=>{const hasMatch=Array.from(guide.querySelectorAll('.step-card')).some(card=>!card.classList.contains('hidden-search'));guide.classList.toggle('hidden-search',q!==''&&!hasMatch)});if(q===''){document.querySelectorAll('.hidden-search').forEach(e=>e.classList.remove('hidden-search'));showGuide('kich-hoat')}}
+function openLightbox(src,alt){document.getElementById('lightboxImg').src=src;document.getElementById('lightboxText').innerText=alt;document.getElementById('lightbox').classList.add('show')}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('show')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});markCard('kich-hoat');
